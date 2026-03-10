@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 50px;
+  height: 50px;
+}
+button {
+  background-color: rgb(255, 0, 60);
+  width: 110px;
+  height: 40px;
+}
+.b {
+  background-color: rgb(255, 0, 0);
+}
+.A {
+  display: flex;
+  background-color: rgb(55, 55, 236);
+  justify-content: space-between;
+  padding: 7px 65px;
+  color: aliceblue;
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  column-gap: 18px;
+}
+
+.B {
+  display: flex;
+  flex-direction: column;
+  row-gap: 180px;
+  background-color: rgb(41, 92, 231);
+  color: aliceblue;
+  padding: 70px 55px;
+  height: calc(100vh - 94px);
+}
